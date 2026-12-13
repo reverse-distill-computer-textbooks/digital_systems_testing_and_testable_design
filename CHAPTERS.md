@@ -1,0 +1,18 @@
+# Chapter index
+
+- [Digital Systems Testing and Testable Design: start here](start.md)
+- [1. Testing hardware that has already been built](chapters/01.md)
+- [2. Choosing how to represent a circuit](chapters/02.md)
+- [3. Executing the good-circuit model](chapters/03.md)
+- [4. Turning physical defects into testable models](chapters/04.md)
+- [5. Predicting which faults a test detects](chapters/05.md)
+- [6. Finding tests for a single stuck site](chapters/06.md)
+- [7. Modeling unintended connections](chapters/07.md)
+- [8. Testing behavior from a functional description](chapters/08.md)
+- [9. Build in access for manufacturing tests](chapters/09.md)
+- [10. Condense circuit test responses](chapters/10.md)
+- [11. Place test generators and checkers near the design](chapters/11.md)
+- [12. Infer likely fault locations from observations](chapters/12.md)
+- [13. Make hardware expose its own errors](chapters/13.md)
+- [14. Test programmable logic arrays through their regular structure](chapters/14.md)
+- [15. Infer faulty units from reports about other units](chapters/15.md)

@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Digital Systems Testing and Testable Design: start here",
+    "file": "start.md",
+    "part": ""
+  },
+  {
+    "title": "1. Testing hardware that has already been built",
+    "file": "chapters/01.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "2. Choosing how to represent a circuit",
+    "file": "chapters/02.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "3. Executing the good-circuit model",
+    "file": "chapters/03.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "4. Turning physical defects into testable models",
+    "file": "chapters/04.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "5. Predicting which faults a test detects",
+    "file": "chapters/05.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "6. Finding tests for a single stuck site",
+    "file": "chapters/06.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "7. Modeling unintended connections",
+    "file": "chapters/07.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "8. Testing behavior from a functional description",
+    "file": "chapters/08.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "9. Build in access for manufacturing tests",
+    "file": "chapters/09.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "10. Condense circuit test responses",
+    "file": "chapters/10.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "11. Place test generators and checkers near the design",
+    "file": "chapters/11.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "12. Infer likely fault locations from observations",
+    "file": "chapters/12.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "13. Make hardware expose its own errors",
+    "file": "chapters/13.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "14. Test programmable logic arrays through their regular structure",
+    "file": "chapters/14.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "15. Infer faulty units from reports about other units",
+    "file": "chapters/15.md",
+    "part": "Chapters"
+  }
+]

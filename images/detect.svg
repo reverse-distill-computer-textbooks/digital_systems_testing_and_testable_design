@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 164" role="img" aria-labelledby="t d">
+<title id="t">How a vector detects a modeled fault</title><desc id="d">Set the modeled site to the opposite value in the good circuit, propagate the difference, and compare an observed output.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#146c62"/></marker></defs>
+<rect width="690" height="164" rx="12" fill="#edf8f6"/><g fill="#fff" stroke="#146c62"><rect x="25" y="36" width="167" height="58" rx="8"/><rect x="259" y="36" width="172" height="58" rx="8"/><rect x="498" y="36" width="167" height="58" rx="8"/></g>
+<g fill="none" stroke="#146c62" stroke-width="3" marker-end="url(#a)"><path d="M192 65h66"/><path d="M431 65h66"/></g>
+<g fill="#103e39" font-family="system-ui,sans-serif" font-size="16" text-anchor="middle"><text x="108" y="71">Activate the site</text><text x="345" y="71">Propagate a change</text><text x="582" y="71">Observe a mismatch</text><text x="345" y="132">A pattern that only activates the site is not enough.</text></g></svg>
